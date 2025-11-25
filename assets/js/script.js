@@ -157,3 +157,37 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+
+// handle contact form submit using Formspree
+form.addEventListener('submit', async function (e) {
+  e.preventDefault();
+
+  // disable button to prevent double submits
+  formBtn.setAttribute('disabled', '');
+
+  const formData = new FormData(form);
+
+  try {
+    const res = await fetch('https://formspree.io/f/xyzajwon', {
+      method: 'POST',
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (res.ok) {
+      alert('Mensaje enviado. Gracias!');
+      form.reset();
+      // keep button disabled until user types again; input listeners will re-enable
+    } else {
+      const data = await res.json();
+      alert(data.error || 'Error al enviar el formulario. Intenta nuevamente.');
+      formBtn.removeAttribute('disabled');
+    }
+
+  } catch (err) {
+    alert('Error de red. Intenta nuevamente.');
+    formBtn.removeAttribute('disabled');
+  }
+
+});
