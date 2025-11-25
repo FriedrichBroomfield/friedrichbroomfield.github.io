@@ -1,0 +1,107 @@
+ 
+Federico Ambrosio E. Retamal Rojas  
+ 
+ 
+ 
+ 
+LinkedIn  • Santiago, Metropolitan Area  • amb.retamal @gmail.com  • +56 9 97108939  
+ 
+Economist (B.A. & M.A.) with experience in quantitative research, econometric modeling, and Python -based data analysis. 
+Background includes simulation -based studies, time -series modeling, and metric evaluation. I’m interested  in analytical 
+roles involving finance, policy, or empirical research.  
+ 
+Experience
+ 
+ Adolfo Ibañez University                 Santiago , MET  
+Teacher Assistant  – Postgraduate  Level    
+• Masters  of Business  Analytics  – Course “ Times Series ” imparted by Pablo Pincheira , 2nd bimester 202 5. 
+• Masters on Finance – Course “Internacional Finance ” imparted by Kevin Cowan , 4th bimester 202 4. 
+ 
+Adolfo Ibañez University                 Santiago , MET  
+Research Assistant  – Pablo Pincheira, PhD  January 202 5– February 2025 
+• Executed over 10,000 Monte Carlo simulations in Python to assess the statistical power and empirical size of 
+hypothesis tests in AR(1 –3) models . 
+• Applied HAC variance estimation and distributional extensions (t -Student, normal) to evaluate estimator 
+consistency and robustness . 
+• Produced 59 analytical tables  summarizing simulation results across varying persistence levels, sample sizes, and 
+model structures . 
+• Authored a technical research report detailing theoretical motivation, data generation process, and simulation -
+based inference results . 
+ 
+  Central Bank of Chile         Santiago , MET  
+Professional  Internship  - Financial Markets Division  January 2024 –March  2024  
+• Designed a replicable methodology to quantify the ESG impact of the Central Bank’s external  portfolio, aligning with 
+TCFD  and NGFS  standards . 
+• Built Python -based tool  to calculate and compare four TCFD metrics  (WACI, Carbon Footprint, Total and Intensity 
+Emissions) using 2016 –2022 portfolio data . 
+• Conducted cross -sectional and time -series analyses  across Chile, Brazil, Uruguay, Sweden, and South Korea using 
+Bloomberg, IMF COFER, and EDGAR  datasets  
+• Authored a methodological report and final presentation summarizing statistical findings, data constraints, and 
+recommendations in case of  considering  climate -risk analytics in monetary policy.  
+ Adolfo Ibañez University           Santiago , MET  
+Teacher Assistant  - Undergraduate Level    
+• Bachelor's on Law – Course “ Leadership ” imparted by María Jesús Cespedes , 2nd semester 202 3. 
+• Bachelors  in Economics – Course “ Economical Mathematics ” imparted by Héctor Martinovic , 2nd semester 2022.  
+• Bachelors  in Economics – Course “ Microeconomics ” imparted by Alvaro Herrera , 1st semester 2022.  
+ 
+ Star-up: Smart Cooking            City,  State  
+Co-fouder     January 202 0– February 2020 
+• Managed expense control, marketing campaigns, and customer engagement strategies to support early -stage 
+business operations  
+• Oversaw accounting processes, financial reporting, and cash flow tracking to maintain budget efficiency . 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Education
+ 
+Adolfo Ibañez University  Santiago , MET  
+Masters in Economics,  GPA: 6.3  /7.0  February 2024 – October  2025 
+Thesis : “Exploiting Asymmetries in a Trading -based Test of Predictability ” 
+Relevant Coursework: International Finance, Time Series, Advanced Macroeconomics  
+ 
+Adolfo Ibáñez University  Santiago,  MET  
+Bachelor's Degree in Economics,  N° 14 out of 108  February 2020 – December  2024 
+Relevant Coursework: Econometrics, Microeconomic Theory, Elective C oncentration in Civil Engineering   
+ 
+Leadership & 
+Activities
+ 
+ Visionarios  Santiago , MET  
+ Capta in  March  2024 – October  2025 
+• Led a volunteer team in the planning and execution of community development projects . 
+• Organized and facilitated engagement activities promoting collaboration and social impact . 
+ Adolfo Ibáñez University – “Trabajos Voluntarios”  Santiago,  MET  
+ Volunteer Member  January 202 3– July 2025 
+• Participated in weekly meetings and community service workshops for children  
+• Contributed to the construction of public spaces and playgrounds in underserved area s 
+Student Federation – Adolfo Ibáñez University  Santiago,  MET  
+Board Member - Head of Student Affairs Department  January 202 3 – November  2023 
+• Managed the administration of student scholarships and communication of university policies and rights . 
+• Conducted monthly student surveys and coordinated weekly meetings with departmental and university 
+leadership . 
+University Choir – Adolfo Ibáñez University  Santiago,  MET  
+Board Member – Treasurer  March  2024 – October  2025 
+• Oversaw expense control, budgeting, and accounting for choir operations . 
+• Managed financial resources and liaised with university administration for funding approval . 
+ 
+Achievements
+ 
+• Academic Honor Scholarship  — awarded for 4 consecutive years for sustained academic excellence  
+• Pedro Luis González Scholarship  Academic Excellence  — awarded for 6 consecutive years for top academic 
+performance  
+• Young Leader UAI 2023  — recognized for leadership and community engagement  
+ 
+Skills & 
+Interests
+ 
+Technical:  Python (intermediate –advanced), Stata (intermediate), R (basic –intermediate), Excel (intermediate –advanced), 
+Bloomberg Terminal (basic), LaTeX (intermediate),Microsoft Office (advanced)  
+Python Tools & Libraries:  Jupyter Notebook, VS Code, NumPy, pandas, matplotlib, seaborn, statsmodels, scikit -learn, 
+yfinance  
+Languages:  Native Spanish, Advanced English (C1)  
+Interests:  International Politics , International Finances , Ethics, Computing and Applied Mathematics, History, Music, and 
+Cooking  

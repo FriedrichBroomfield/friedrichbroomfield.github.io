@@ -47,7 +47,7 @@
 
         <div class="info-content">
           <h1 class="name" title="Federico Retamal">Federico Retamal</h1>
-          <p class="title">Econonomist</p>
+          <p class="title">Economist</p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
@@ -87,7 +87,7 @@
             <div class="contact-info">
               <p class="contact-title">Phone</p>
 
-              <a href="tel:+56997109030" class="contact-link">+56 (9) 9710 9030</a>
+              <a href="tel:+56997108939" class="contact-link">+56 (9) 9710 8939</a>
             </div>
 
           </li>
@@ -133,8 +133,8 @@
           </li>
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
+            <a href="https://www.linkedin.com/in/federico-ambrosio-retamal-rojas" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
             </a>
           </li>
 
@@ -177,11 +177,11 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button class="navbar-link" data-nav-link>Research</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
+            <button class="navbar-link disabled" data-nav-link disabled aria-disabled="true" title="Coming soon">Blog</button>
           </li>
 
           <li class="navbar-item">
@@ -208,16 +208,56 @@
 
         <section class="about-text">
           <p>
-            I'm a undiagnosed ezquisofric economist with a passion for data and code
+            Economist (M.A.) specializing in quantitative research, econometric modelling and Python-based data analysis. I design reproducible workflows, simulation-based studies and time-series models to address questions in finance and public policy.
           </p>
 
           <p>
-            My job is to build functional and user-friendly economic models and analyses that are both accurate and insightful.
-            Moreover, I
-            add a personal touch to my work and make sure that it is clear and easy to understand. My aim is to bring
-            across your
-            message and identity in the most creative way. I created economic strategies for many famous brand companies.
+            I combine strong technical skills (Python, Stata, R) with experience producing methodological reports and presentations for academic and policy audiences. My goal is to translate complex data into clear, actionable analysis.
           </p>
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="people-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Leadership & Achievements</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Visionarios — Captain</h4>
+
+              <span>Mar 2024 — Oct 2025</span>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Student Federation — Head of Student Affairs</h4>
+
+              <span>Jan 2023 — Nov 2023</span>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Honors & Awards</h4>
+
+              <span>Academic distinctions</span>
+
+              <p class="timeline-text">
+                Academic Honor Scholarship (4 yrs); Pedro Luis González Scholarship; Young Leader UAI 2023.
+              </p>
+
+            </li>
+
+          </ol>
+
         </section>
 
 
@@ -227,7 +267,7 @@
 
         <section class="service">
 
-          <h3 class="h3 service-title">What i'm doing</h3>
+          <h3 class="h3 service-title">What I'm Doing</h3>
 
           <ul class="service-list">
 
@@ -239,10 +279,10 @@
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Econometric Models</h4>
+                <h4 class="h4 service-item-title">Econometric Modelling</h4>
 
                 <p class="service-item-text">
-                  Esquisofrenic approach to building robust econometric models for data analysis.
+                  Design and validation of reproducible econometric models (simulations, HAC, robustness testing) aimed at applied research and policy evaluation.
                 </p>
               </div>
 
@@ -255,11 +295,11 @@
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Data management</h4>
+                    <h4 class="h4 service-item-title">Data Science & Pipelines</h4>
 
-                <p class="service-item-text">
-                  High-quality data management and organization for effective economic analysis.
-                </p>
+                    <p class="service-item-text">
+                      Reproducible Python pipelines for data cleaning, analysis and visualization (pandas, NumPy, matplotlib). Integration of financial and public datasets (Bloomberg, EDGAR, IMF).
+                    </p>
               </div>
 
             </li>
@@ -287,10 +327,10 @@
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Statistics</h4>
+                <h4 class="h4 service-item-title">Policy & Applied Research</h4>
 
                 <p class="service-item-text">
-                  I provide high-quality statistical analysis and interpretation for economic data.
+                  Empirical analysis and clear communication of results for academic and policy audiences. Preparation of methodological reports and executive presentations.
                 </p>
               </div>
 
@@ -301,132 +341,34 @@
         </section>
 
 
-        <!--
-          - testimonials
-        -->
-
+        <!-- Testimonials: hidden by default. Visitors can submit one; submissions are saved as pending for manual review. -->
         <section class="testimonials">
 
           <h3 class="h3 testimonials-title">Testimonials</h3>
+          <!-- Published testimonials (rendered dynamically) -->
+          <ul id="published-testimonials-view" class="testimonials-list has-scrollbar"></ul>
 
-          <ul class="testimonials-list has-scrollbar">
+            <div class="content-card">
+            <p style="color:var(--light-gray); margin-bottom:12px;">
+              There are no published testimonials yet. Visitors may submit a testimonial below — submissions are saved as pending and will appear here after your review.
+            </p>
 
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
+            <form id="testimonial-form" class="form">
+              <input type="text" name="name" class="form-input" placeholder="Your name" required>
+              <input type="text" name="role" class="form-input" placeholder="Role / Organization (optional)">
+              <textarea name="message" class="form-input" placeholder="Your testimonial" required></textarea>
+              <button class="form-btn" type="submit">Submit Testimonial</button>
+            </form>
 
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
+            <p id="testimonial-feedback" style="margin-top:12px; color:var(--light-gray);"></p>
 
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Federico is on Crack!
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Federico make our data public!
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Federico is the best economist I have ever met!
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Federico delete Windows32 from my computer!
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
+            <p style="margin-top:8px; color:var(--light-gray-70); font-size: 13px;">To publish a submitted testimonial, add it to this page after review.</p>
+          </div>
 
         </section>
 
 
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Federico is on Crack!
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
+        <!-- Testimonials modal removed (testimonials are pending review before publishing) -->
 
 
         <!-- 
@@ -495,6 +437,11 @@
           <h2 class="h2 article-title">Resume</h2>
         </header>
 
+        <!-- CV download button -->
+        <div style="display:flex; justify-content:flex-end; margin-bottom:12px;">
+          <a class="download-cv-btn" href="./assets/files/CV-Federico-Retamal.pdf" download="CV-Federico-Retamal.pdf" title="Download CV">Download CV</a>
+        </div>
+
         <section class="timeline">
 
           <div class="title-wrapper">
@@ -509,41 +456,24 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">University Adolfo Ibañez </h4>
+              <h4 class="h4 timeline-item-title">Adolfo Ibañez University — Master in Economics</h4>
 
-              <span>2007 — 2008</span>
+              <span>Feb 2024 — Oct 2025</span>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                Thesis: “Exploiting Asymmetries in a Trading-based Test of Predictability”. Relevant coursework: International Finance, Time Series, Advanced Macroeconomics.
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">University Adolfo Ibañez</h4>
+              <h4 class="h4 timeline-item-title">Adolfo Ibañez University — Bachelor's Degree in Economics</h4>
 
-              <span>2006 — 2007</span>
-
-              <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">University Adolfo Ibañez</h4>
-
-              <span>2002 — 2004</span>
+              <span>Feb 2020 — Dec 2024</span>
 
               <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
+                Graduated with high academic standing (N° 14 / 108). Relevant coursework: Econometrics, Microeconomic Theory, electives in Civil Engineering.
               </p>
 
             </li>
@@ -566,42 +496,60 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Boss</h4>
+              <h4 class="h4 timeline-item-title">Adolfo Ibañez University — Research Assistant (Pablo Pincheira, PhD)</h4>
 
-              <span>2015 — Present</span>
+              <span>Jan 2025 — Feb 2025</span>
 
               <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
+                Executed &gt;10,000 Monte Carlo simulations in Python to evaluate power and size of tests in AR models; applied HAC variance estimation and produced extensive analytical tables and a technical research report.
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Boss</h4>
+              <h4 class="h4 timeline-item-title">Adolfo Ibañez University — Teaching Assistant (Postgraduate)</h4>
 
-              <span>2013 — 2015</span>
+              <span>2024 — 2025</span>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                Supported postgraduate courses (Masters in Business Analytics — Time Series; Masters in Finance — International Finance). Duties: labs, problem sets, grading and student mentoring for advanced quantitative topics.
               </p>
 
             </li>
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Boss</h4>
+              <h4 class="h4 timeline-item-title">Central Bank of Chile — Professional Internship, Financial Markets Division</h4>
 
-              <span>2010 — 2013</span>
+              <span>Jan 2024 — Mar 2024</span>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                Designed methodology to quantify ESG impact of the external portfolio (TCFD & NGFS alignment). Built Python tools to compute WACI, carbon footprint and emissions metrics; conducted cross-sectional and time-series analyses with Bloomberg, IMF and EDGAR.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Adolfo Ibañez University — Teaching Assistant (Undergraduate)</h4>
+
+              <span>2022 — 2023</span>
+
+              <p class="timeline-text">
+                Assisted undergraduate courses (Microeconomics, Economical Mathematics, Leadership): led tutorials, supported grading and facilitated student exercises.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Smart Cooking — Co-founder</h4>
+
+              <span>Jan 2020 — Feb 2020</span>
+
+              <p class="timeline-text">
+                Managed operations, expense control, marketing and accounting for an early-stage start-up; supported financial reporting and cash-flow tracking.
               </p>
 
             </li>
@@ -613,39 +561,15 @@
         <section class="skill">
 
           <h3 class="h3 skills-title">My skills</h3>
+          <p class="about-text" style="margin-bottom:12px;">
+            Versatile economist with a holistic approach: I combine econometric modelling, data analysis and clear communication to solve real problems in finance and public policy.
+          </p>
 
           <ul class="skills-list content-card">
-
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">Brain Damage</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Time use efficiency</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
+                <h5 class="h5">Quantitative Analysis (Python, Econometrics)</h5>
                 <data value="90">90%</data>
               </div>
 
@@ -658,12 +582,38 @@
             <li class="skills-item">
 
               <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
+                <h5 class="h5">Data Engineering & Tools (Pandas, Excel)</h5>
+                <data value="85">85%</data>
               </div>
 
               <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Policy & Applied Research</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Communication & Presentation</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
               </div>
 
             </li>
@@ -682,10 +632,10 @@
         - #Proyects
       -->
 
-      <article class="portfolio" data-page="portfolio">
+      <article class="portfolio" data-page="research">
 
         <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+          <h2 class="h2 article-title">Research & Projects</h2>
         </header>
 
         <section class="projects">
@@ -697,15 +647,15 @@
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Web design</button>
+              <button data-filter-btn>Research</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Applications</button>
+              <button data-filter-btn>Policy</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Web development</button>
+              <button data-filter-btn>Start-up</button>
             </li>
 
           </ul>
@@ -729,15 +679,15 @@
               </li>
 
               <li class="select-item">
-                <button data-select-item>Web design</button>
+                <button data-select-item>Research</button>
               </li>
 
               <li class="select-item">
-                <button data-select-item>Applications</button>
+                <button data-select-item>Policy</button>
               </li>
 
               <li class="select-item">
-                <button data-select-item>Web development</button>
+                <button data-select-item>Start-up</button>
               </li>
 
             </ul>
@@ -746,165 +696,29 @@
 
           <ul class="project-list">
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+            <!-- Thesis / Trading predictability (simplified: image + title) -->
+            <li class="project-item active" data-filter-item data-category="research">
+              <a href="#" class="project-link">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                  <img src="./assets/images/project-1.jpg" alt="Thesis" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
+                <h3 class="project-title">Trading Predictability — Master's Thesis</h3>
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
+            <!-- Smart Cooking (simplified: image + title) -->
+            <li class="project-item active" data-filter-item data-category="start-up">
+              <a href="#" class="project-link">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                  <img src="./assets/images/project-4.png" alt="Smart Cooking" loading="lazy">
                 </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
+                <h3 class="project-title">Smart Cooking — Co-founder</h3>
               </a>
             </li>
 
@@ -930,177 +744,10 @@
 
         <section class="blog-posts">
 
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
+          <div class="coming-soon">
+            <p>Section under development</p>
+            <p>We're working on new articles. Check back soon.</p>
+          </div>
 
         </section>
 
@@ -1165,6 +812,34 @@
   <!--
     - custom js link
   -->
+  <!-- Admin panel (hidden) - open via URL fragment `#admin` and enter password -->
+  <div id="admin-panel" class="admin-panel" aria-hidden="true">
+    <div class="admin-panel-inner content-card">
+      <button id="admin-close" class="admin-close" aria-label="Close admin panel">Close</button>
+
+      <h2 class="h2">Testimonials — Admin</h2>
+
+      <p id="admin-note" style="color:var(--light-gray-70); margin-bottom:12px;">Protected area. Provide password to continue.</p>
+
+      <div id="admin-controls" style="display:none;">
+
+        <h3 class="h3">Pending</h3>
+        <ul id="pending-list" class="admin-list"></ul>
+
+        <h3 class="h3" style="margin-top:12px;">Published</h3>
+        <ul id="published-list" class="admin-list"></ul>
+
+        <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+          <button id="export-pending" class="form-btn">Export Pending (JSON)</button>
+          <button id="clear-pending" class="form-btn">Clear Pending</button>
+          <button id="seed-pending" class="form-btn">Insert Sample Pending</button>
+        </div>
+
+        <p style="margin-top:10px; color:var(--light-gray); font-size:13px;">Published testimonials are saved in localStorage under <code>publishedTestimonials</code>. To publish site-wide, copy items into this page or implement server-side storage.</p>
+
+      </div>
+    </div>
+  </div>
   <script src="./assets/js/script.js"></script>
 
   <!--
